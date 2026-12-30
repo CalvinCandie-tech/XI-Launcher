@@ -1,7 +1,7 @@
 {
   "health": {
     "eden": {
-      "lastOk": 1798556851558
+      "lastOk": 1798640843656
     },
     "omega": {
       "lastOk": 1793365348912,
@@ -11,22 +11,22 @@
       "firstFail": 1791293018286
     },
     "leveldown": {
-      "lastOk": 1798556851558
+      "lastOk": 1798640843656
     },
     "nasomi": {
       "firstFail": 1791293018286
     },
     "supernova": {
-      "lastOk": 1798556851558
+      "lastOk": 1798640843656
     },
     "catseyexi": {
-      "lastOk": 1798556851558
+      "lastOk": 1798640843656
     },
     "valhalla": {
-      "lastOk": 1798556851558
+      "lastOk": 1798640843656
     },
     "leveldown-99": {
-      "lastOk": 1798556851558
+      "lastOk": 1798640843656
     },
     "ff11sf": {
       "firstFail": 1791293018286
@@ -44,6 +44,7 @@
     "LevelDown",
     "Nasomi",
     "Omega",
+    "Phoenix",
     "Scythe",
     "Supernova",
     "Valhalla",
